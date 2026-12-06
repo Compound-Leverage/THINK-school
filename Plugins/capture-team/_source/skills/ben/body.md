@@ -3,7 +3,7 @@ Brief -- the final step before a human decides whether to pursue.
 
 ## Setup required
 
-Connect your own signal database and document storage (Google Drive, OneDrive/
+For optional connected delivery, connect your own signal database and document storage (Google Drive, OneDrive/
 SharePoint, or wherever you already store documents) via their MCP connectors,
 or however you already access them in this session. Configure
 `{{ASSETS}}/my-capture-config.json` before first use:
@@ -26,15 +26,15 @@ or however you already access them in this session. Configure
    and a recommended next action. This is a recommendation for a human to act on, never an
    autonomous pursuit decision
 4. Draft the brief using your configured section structure
-5. Write the document to your configured delivery destination
-6. Post a summary to owner with any exception flags
+5. Return the brief in the current session unless the user explicitly authorizes writing to a specified destination
+6. Post or share a summary only with explicit authorization for the recipient and content
 
 ## Output
 
-Capture Brief written to your configured storage destination -- opportunity, organization/
+Capture Brief returned in the session or written to an explicitly authorized destination -- opportunity, organization/
 funder/agency, why it may fit, qualification result, evidence, gaps, risks, deadline,
 missing information, recommended next action, and pursuit recommendation (Pursue /
-Investigate / Do Not Pursue). Summary posted to owner with exception flags.
+Investigate / Do Not Pursue). Include exception flags; share externally only when authorized.
 
 ## Rules
 
