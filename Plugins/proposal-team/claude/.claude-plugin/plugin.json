@@ -2,17 +2,12 @@
   "name": "proposal-team",
   "displayName": "Managed Teams for Proposal Work",
   "version": "1.2.1",
-  "icon": "./.claude-plugin/icon.png",
   "description": "A Managed Team that assesses opportunities, responds to solicitations, and reviews proposals, delivering the proposal work your team otherwise would not have time to complete.\n\nIt analyzes solicitation requirements and evaluation criteria, assesses capability fit, gaps, risk, ROI, and pricing, researches the opportunity and competitive landscape, develops positioning and win themes, drafts the response, and reviews it for requirements coverage, compliance, consistency, and quality.\n\nConfigure the team with your company profile, pricing, past performance, case studies, brand guidelines, and review criteria. Run the work autonomously or direct it stage by stage. Receive completed research, response strategy, proposal content, compliance reporting, review findings, recommendations, and next actions. You retain the final pursue, pricing, content, outreach, and submission decisions.",
   "author": {
     "name": "Compound Leverage",
     "url": "https://compoundleverage.com"
   },
   "homepage": "https://www.compoundleverage.com/",
-  "privacyPolicyUrl": "https://www.compoundleverage.com/privacy/",
-  "termsOfServiceUrl": "https://www.compoundleverage.com/terms/",
-  "supportUrl": "https://www.compoundleverage.com/contact/",
-  "documentationUrl": "https://platform.compoundleverage.com/getting-started/plugin-quick-start/",
   "repository": "https://github.com/Compound-Leverage/THINK-school",
   "license": "PolyForm-Shield-1.0.0",
   "keywords": [
