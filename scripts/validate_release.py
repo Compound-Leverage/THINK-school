@@ -49,7 +49,8 @@ for manifest, platform, metadata in [
             package_versions[(name, platform)] = version
             if platform == "claude":
                 icon = details.get("icon", "")
-                require(isinstance(icon, str) and bool(icon), f"{meta}: missing directory icon")
+                require(icon == "./.claude-plugin/icon.png", f"{meta}: incorrect directory icon location")
+                require(not (package / "assets/think-school.png").exists(), f"{meta}: obsolete Claude icon")
                 if isinstance(icon, str) and icon:
                     require(not Path(icon).is_absolute() and ".." not in Path(icon).parts,
                             f"{meta}: icon must stay inside plugin root: {icon}")

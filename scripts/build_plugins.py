@@ -13,7 +13,7 @@ Package-boundary note (corrected 2026-11-15): each platform package must be
 self-contained. OpenAI requires the manifest at the plugin root and all declared paths
 to stay inside that root with a ./ prefix. Claude's directory likewise requires its
 icon inside the Claude plugin root. The source icon and customization templates are
-therefore rendered into both openai/assets/ and claude/assets/. Team-level assets/ are
+rendered into openai/assets/ and .claude-plugin/icon.png respectively; templates stay in assets/. Team-level assets/ are
 also retained for repository compatibility, but released packages never depend on them.
 
 Scope note: plugin.json, the shared icon/config assets, and the per-platform README are
@@ -63,7 +63,7 @@ def render_claude_plugin_json(manifest, descriptions):
         # Directory-only metadata: Claude Code currently warns that it ignores this
         # field, while Anthropic's directory requires it and requires the path to stay
         # inside the plugin root.
-        "icon": "./assets/think-school.png",
+        "icon": "./.claude-plugin/icon.png",
         "description": descriptions["long_description"],
         "author": {"name": manifest["author"]["name"], "url": manifest["author"]["url"]},
         "homepage": manifest["shared_urls"]["homepage"],
@@ -208,7 +208,7 @@ def render_team(team):
     # Keep the team-level copy for repository compatibility.
     icon = read_bytes(src / "icon" / "think-school.png")
     out["assets/think-school.png"] = icon
-    out["claude/assets/think-school.png"] = icon
+    out["claude/.claude-plugin/icon.png"] = icon
     out["openai/assets/think-school.png"] = icon
 
     # Customization/config templates are copied inside both platform roots so no
@@ -303,6 +303,8 @@ def check_team(team):
 def write_team(team):
     generated = render_team(team)
     base = ROOT / "Plugins" / team
+    # Remove the retired Claude icon so regeneration cannot leave package drift.
+    (base / "claude/assets/think-school.png").unlink(missing_ok=True)
     for rel, content in generated.items():
         dest = base / rel
         dest.parent.mkdir(parents=True, exist_ok=True)

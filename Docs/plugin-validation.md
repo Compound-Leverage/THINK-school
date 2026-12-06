@@ -36,7 +36,7 @@ validates the manifest and icon paths, and zips that.
 Anthropic's public directory reads the `icon` field even though Claude Code itself
 currently reports that field as directory-only metadata. The icon path must resolve
 inside the Claude plugin root. Each Claude package therefore carries
-`assets/think-school.png` and references it as `./assets/think-school.png`; do not point
+`.claude-plugin/icon.png` and references it as `./.claude-plugin/icon.png`; do not point
 the Claude manifest at the team-level compatibility copy outside the plugin root.
 
 `privacyPolicyUrl`, `termsOfServiceUrl`, `supportUrl`, and `documentationUrl` are
