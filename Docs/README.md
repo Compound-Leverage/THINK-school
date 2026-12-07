@@ -14,4 +14,4 @@ Reference material about this repo itself, not about any one persona or plugin.
 
 ## Questions
 
-Post in the [THINK School community](https://www.skool.com/thinkschool/about) or visit [compoundleverage.com](https://compoundleverage.com).
+Post in the [THINK School community](https://www.skool.com/work-less-do-more-2569/about) or visit [compoundleverage.com](https://compoundleverage.com).

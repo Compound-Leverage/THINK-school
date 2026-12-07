@@ -65,7 +65,7 @@
   "delivery": {
     "_instructions": "Where Ben's finished briefs land. Named for Google Drive for illustration only -- use whatever storage location (OneDrive, SharePoint, etc.) and identifier your own tool needs.",
     "google_drive_folder_id": "[YOUR STORAGE FOLDER/LOCATION ID]",
-    "share_with_owner_on_completion": true
+    "share_with_owner_on_completion": false
   },
 
   "brief_structure": {

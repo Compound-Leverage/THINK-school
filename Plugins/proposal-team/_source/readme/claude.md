@@ -27,3 +27,15 @@ Choose autonomous internal execution or human-led stage gating. Authorized human
 ## Learn and verify
 
 [Proposal quickstart](../../../Docs/quickstart-proposal.md) · [Sample deliverable](../../../Docs/samples/proposal-discovery-brief.md) · [Release checklist](../../../Docs/plugin-validation.md)
+
+## Additional reviewer examples
+
+> Analyze a fictional solicitation and produce a compliance matrix and provisional response outline without submission.
+
+> Review a supplied fictional proposal against its requirements; report numbered findings and proposed corrections without changing the original.
+
+## Troubleshooting and privacy
+
+If a connector is missing, use supplied files or session context and report limitations. If a skill is unavailable, verify installation and reload the client. Keep confidential configuration in authorized private storage, not public repositories. Do not include credentials or unnecessary personal information.
+
+[Privacy policy](https://www.compoundleverage.com/privacy/) · [Terms](https://www.compoundleverage.com/terms/) · [Support](https://www.compoundleverage.com/contact/) · [Documentation](https://platform.compoundleverage.com/getting-started/plugin-quick-start/)

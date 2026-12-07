@@ -11,10 +11,14 @@ shared_urls:
   terms_of_service: https://www.compoundleverage.com/terms/
 
 claude:
-  version: "1.2.1"
+  # Claude Code's plugin.json recognizes only name/displayName/version/description/
+  # author/homepage/repository/license/keywords. support/privacy/terms/documentation
+  # URLs are unsupported directory-only fields (the native validator flags them as
+  # unknown), so they are intentionally not rendered into the Claude manifest. The
+  # canonical support/privacy/terms destinations live in the marketplace manifest
+  # owner contact and the repository SUPPORT.md/PRIVACY.md/TERMS.md.
+  version: "1.2.3"
   display_name: "Managed Teams for Capture Work"
-  support_url: https://www.compoundleverage.com/contact/
-  documentation_url: https://platform.compoundleverage.com/getting-started/plugin-quick-start/
   keywords:
     - ai-team
     - digital-employee
@@ -25,7 +29,7 @@ claude:
     - intelligence-brief
 
 openai:
-  version: "1.2.1"
+  version: "1.2.3"
   display_name: "Managed Team for Capture Work"
   short_description: "Find, qualify & pursue"
   developer_name: Compound Leverage

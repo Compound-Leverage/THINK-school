@@ -74,8 +74,7 @@ methodology, unchanged:
    re-test dependency
 3. For each capability with no groups mapped yet: run its signal keywords against your
    scanning sources looking for a hit that resolves to a real, bounded group -- not a
-   one-off organization. Write any new match back into your capability map so the next
-   scan treats it as pre-validated
+   one-off organization. Propose new matches for the capability map; persist only after explicit user confirmation
 4. Per qualifying group, count how many member entities show the signal pattern -- this is
    the gap-volume count
 5. Mine each qualifying group for: membership list, buyer identity (who has hiring/
@@ -85,8 +84,7 @@ methodology, unchanged:
    collapse multiple groups into one
 7. A signal that doesn't match any mapped capability, seen more than once, isn't forced into
    a cluster -- log it as a build candidate instead
-8. On a recurring cadence, refresh existing groups: update membership, budget, deadline, and
-   window estimates, and archive any candidate whose window has closed without conversion
+8. When requested or on a host-confirmed schedule, propose updates and archival candidates; persist changes only with explicit authorization
 
 ## Output
 

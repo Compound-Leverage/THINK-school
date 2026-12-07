@@ -48,15 +48,18 @@ for manifest, platform, metadata in [
             require(isinstance(version, str) and bool(version), f"{meta}: missing version")
             package_versions[(name, platform)] = version
             if platform == "claude":
-                icon = details.get("icon", "")
-                require(icon == "./.claude-plugin/icon.png", f"{meta}: incorrect directory icon location")
+                # Claude Code's plugin.json schema does not recognize these directory-only
+                # fields; the native validator reports each as an unknown field. They are
+                # kept out of the shipped manifest so `claude plugin validate` is warning-free.
+                for unsupported in ("icon", "privacyPolicyUrl", "termsOfServiceUrl",
+                                    "supportUrl", "documentationUrl"):
+                    require(unsupported not in details,
+                            f"{meta}: unsupported directory-only field {unsupported!r} must not ship in the Claude manifest")
+                # The icon asset still ships inside the plugin root for the directory to read.
+                icon_file = (package / ".claude-plugin" / "icon.png").resolve()
+                require(icon_file.is_relative_to(package.resolve()) and icon_file.is_file(),
+                        f"{meta}: missing in-root icon: .claude-plugin/icon.png")
                 require(not (package / "assets/think-school.png").exists(), f"{meta}: obsolete Claude icon")
-                if isinstance(icon, str) and icon:
-                    require(not Path(icon).is_absolute() and ".." not in Path(icon).parts,
-                            f"{meta}: icon must stay inside plugin root: {icon}")
-                    icon_file = (package / icon).resolve()
-                    require(icon_file.is_relative_to(package.resolve()) and icon_file.is_file(),
-                            f"{meta}: missing in-root icon: {icon}")
             else:
                 policy = plugin.get("policy", {})
                 require(bool(policy.get("authentication")),

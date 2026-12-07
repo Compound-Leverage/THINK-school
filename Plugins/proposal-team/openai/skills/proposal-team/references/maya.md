@@ -12,7 +12,7 @@ researching, assessing fit, or drafting anything.
 
 Orchestrates the full 7-phase proposal pipeline from intake to final document,
 dispatching Research, Assessment, Strategy, Draft, and QA in autonomous or human-led mode with required human approval
-gates between phases.
+gates for consequential decisions.
 
 ## Workflow
 
@@ -24,8 +24,7 @@ gates between phases.
 6. **QA** (`references/diego.md`) -- five-check review, PASS/WARNING/FAIL verdict
 7. **Output** -- final document, your brand guidelines applied
 
-Every phase reports back and gates before advancing. A REVISE/FAIL verdict at any gate
-sends the relevant phase back for rework before continuing.
+In human-led mode, report and pause between phases. In autonomous mode, continue safe internal analysis and provisional drafting without routine handoff pauses; stop for required human business decisions, missing essential evidence, or external action authorization. Never bypass a required pursuit, pricing, final content, or submission approval. A REVISE/FAIL verdict sends the relevant phase back for rework.
 
 **Research and Assessment answer different questions -- don't duplicate them.**
 Research asks "is this opportunity potentially worth pursuing?" (requirements,
