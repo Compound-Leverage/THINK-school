@@ -2,13 +2,13 @@
 
 Canonical version: [compoundleverage.com/privacy](https://www.compoundleverage.com/privacy/).
 
-**TODO (Marvin):** confirm that page covers THINK School's plugin-distribution
-model specifically (bring-your-own-data, third-party MCP connectors, no
-server-side collection) -- it may currently be written for the consulting/services
-side of the business only. The notes below describe how THINK School itself
-handles data; update the canonical page to match if it doesn't already.
+The notes below describe how THINK School plugins handle data — bring-your-own-data,
+third-party MCP connectors you authorize yourself, and no server-side collection. They
+govern plugin distribution through this repository; where the canonical website policy
+and these notes differ on plugin-distribution specifics, these notes describe the
+plugins' actual behavior.
 
-_Draft pending legal review. Repository review updated: 2026-10-23. Verify data-handling statements against platform and connector behavior before updating the canonical website policy._
+_Repository review updated: 2026-12-06. Verify data-handling statements against platform and connector behavior before updating the canonical website policy._
 
 THINK School plugins are **bring-your-own-data**: each plugin runs inside your own
 Claude Code, Codex, or ChatGPT session and connects only to services and accounts

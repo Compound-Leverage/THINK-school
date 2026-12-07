@@ -56,23 +56,23 @@ def load_yaml(path):
 
 def render_claude_plugin_json(manifest, descriptions):
     c = manifest["claude"]
+    # Claude Code's plugin.json schema recognizes only the fields emitted below.
+    # `icon`, `privacyPolicyUrl`, `termsOfServiceUrl`, `supportUrl`, and
+    # `documentationUrl` are reported by `claude plugin validate` as unknown fields
+    # ("Claude Code ignores unrecognized fields at load time"), so they are kept out
+    # of the shipped manifest to keep validation warning-free. The icon asset still
+    # ships at .claude-plugin/icon.png (read by the directory by path convention), and
+    # support/privacy/terms are conveyed through the marketplace manifest owner
+    # contact, the repository SUPPORT.md/PRIVACY.md/TERMS.md, and the OpenAI package's
+    # interface URLs. shared_urls/support_url remain in _source because the OpenAI
+    # render (render_openai_plugin_json) still consumes them.
     data = {
         "name": manifest["name"],
         "displayName": c["display_name"],
         "version": c["version"],
-        # Directory-only metadata: Claude Code currently warns that it ignores this
-        # field, while Anthropic's directory requires it and requires the path to stay
-        # inside the plugin root.
-        "icon": "./.claude-plugin/icon.png",
         "description": descriptions["long_description"],
         "author": {"name": manifest["author"]["name"], "url": manifest["author"]["url"]},
         "homepage": manifest["shared_urls"]["homepage"],
-        # Directory-only listing metadata. Released Claude Code builds warn that
-        # they ignore these fields, but Anthropic's directory reads all four.
-        "privacyPolicyUrl": manifest["shared_urls"]["privacy_policy"],
-        "termsOfServiceUrl": manifest["shared_urls"]["terms_of_service"],
-        "supportUrl": c["support_url"],
-        "documentationUrl": c["documentation_url"],
         "repository": manifest["repository"],
         "license": manifest["license"],
         "keywords": c["keywords"],

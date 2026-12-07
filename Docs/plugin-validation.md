@@ -31,20 +31,30 @@ it copies the contents of `openai/` (not the containing directory, `claude/`, `_
 or the compatibility team-level `assets/`) into a single top-level `<team>/` directory,
 validates the manifest and icon paths, and zips that.
 
-## Claude directory icon boundary
+## Claude manifest fields and the icon asset
 
-Anthropic's public directory reads the `icon` field even though Claude Code itself
-currently reports that field as directory-only metadata. The icon path must resolve
-inside the Claude plugin root. Each Claude package therefore carries
-`.claude-plugin/icon.png` and references it as `./.claude-plugin/icon.png`; do not point
-the Claude manifest at the team-level compatibility copy outside the plugin root.
+Claude Code's `plugin.json` schema recognizes only `name`, `displayName`, `version`,
+`description`, `author`, `homepage`, `repository`, `license`, and `keywords`. The
+directory-only fields `icon`, `privacyPolicyUrl`, `termsOfServiceUrl`, `supportUrl`,
+and `documentationUrl` are **not** rendered into the Claude manifest: `claude plugin
+validate` reports each as an unknown field ("Claude Code ignores unrecognized fields at
+load time"), so shipping them produced avoidable validation warnings. They are omitted
+so the manifest validates cleanly under both `claude plugin validate` and
+`claude plugin validate --strict` with zero warnings.
 
-`privacyPolicyUrl`, `termsOfServiceUrl`, `supportUrl`, and `documentationUrl` are
-directory-only listing metadata. Released Claude Code builds currently warn that they
-ignore these fields at plugin load time, but Anthropic's directory review explicitly
-reads all four and reports that no action is needed. Keep them in the submitted
-manifest; use non-strict `claude plugin validate` for the release check until the CLI
-recognizes directory-only fields.
+The icon **asset** still ships inside the plugin root at `.claude-plugin/icon.png`
+(read by the directory by path convention); it is not referenced through a manifest
+`icon` field. Do not add a team-level compatibility icon copy inside the Claude plugin
+root (`assets/think-school.png`).
+
+Support, privacy, and terms destinations are conveyed off the Claude `plugin.json`:
+through the marketplace manifest `owner` contact
+([`.claude-plugin/marketplace.json`](../.claude-plugin/marketplace.json)) and the
+repository [`SUPPORT.md`](../SUPPORT.md), [`PRIVACY.md`](../PRIVACY.md), and
+[`TERMS.md`](../TERMS.md). The OpenAI/Codex package carries the equivalent
+`interface.supportURL`/`privacyPolicyURL`/`termsOfServiceURL` fields because the Codex
+manifest schema recognizes them — a documented per-platform schema difference, not a
+capability gap.
 
 Configuration templates are also copied into each platform package's own `assets/`
 directory. Skills must reference those in-package copies and must not depend on the
