@@ -15,6 +15,15 @@ def require(condition, message):
     if not condition:
         errors.append(message)
 
+# Marketplace-listing name -> plugin.json identity, for cases where the two are
+# intentionally different. proposal-team's plugin.json identity was renamed to
+# avoid an Anthropic directory name-collision ("too close to" an existing
+# connector/publisher); the marketplace listing name and Plugins/ folder stay
+# "proposal-team" so install commands, docs, and paths are unaffected.
+PACKAGE_NAME_OVERRIDES = {
+    "proposal-team": "compound-leverage-proposal-team",
+}
+
 for manifest, platform, metadata in [
     (".claude-plugin/marketplace.json", "claude", ".claude-plugin/plugin.json"),
     (".agents/plugins/marketplace.json", "openai", ".codex-plugin/plugin.json"),
@@ -43,7 +52,8 @@ for manifest, platform, metadata in [
         meta = package / metadata
         try:
             details = json.loads(meta.read_text(encoding="utf-8"))
-            require(details.get("name") == name, f"{meta}: name mismatch")
+            expected_identity = PACKAGE_NAME_OVERRIDES.get(name, name)
+            require(details.get("name") == expected_identity, f"{meta}: name mismatch")
             version = details.get("version")
             require(isinstance(version, str) and bool(version), f"{meta}: missing version")
             package_versions[(name, platform)] = version
