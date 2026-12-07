@@ -1,4 +1,4 @@
-name: proposal-team
+name: compound-leverage-proposal-team
 author:
   name: Compound Leverage
   url: https://compoundleverage.com
@@ -17,7 +17,7 @@ claude:
   # unknown), so they are intentionally not rendered into the Claude manifest. The
   # canonical support/privacy/terms destinations live in the marketplace manifest
   # owner contact and the repository SUPPORT.md/PRIVACY.md/TERMS.md.
-  version: "1.2.3"
+  version: "1.2.4"
   display_name: "Managed Teams for Proposal Work"
   keywords:
     - ai-team
@@ -33,7 +33,7 @@ claude:
     - grant-writing
 
 openai:
-  version: "1.2.3"
+  version: "1.2.4"
   display_name: "Managed Team for Proposal Work"
   short_description: "Assess, respond & review"
   developer_name: Compound Leverage

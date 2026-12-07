@@ -52,8 +52,8 @@ capability map, ICP profiles, routing flags, your CRM database structure,
 enrichment provider, and delivery destination.
 
 Connect your own CRM, enrichment tool, and document storage (Notion, Airtable,
-Google Drive, OneDrive, whatever you already use) via their MCP connectors, or
-however you already access them in this session. Nothing here requires a
+Google Drive, OneDrive, whatever you already use) however you already access
+them in this session. Nothing here requires a
 specific vendor, and no publisher account or data is required -- every user configures
 their own organization's criteria from scratch.
 

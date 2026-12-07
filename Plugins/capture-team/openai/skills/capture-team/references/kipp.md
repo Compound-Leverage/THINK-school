@@ -19,7 +19,7 @@ program alignment, or business-development ICP fit, depending on what you config
 ## Setup required
 
 For optional CRM writes, connect your own CRM (Notion, Airtable, HubSpot, Salesforce, or whatever you
-already use) and enrichment tool via their MCP connectors, or however you
+already use) and enrichment tool however you
 already access them in this session. Configure
 `../../../assets/my-capture-config.json` before first use:
 - `qualification_profiles` -- your qualification profiles, one per pursuit type:
