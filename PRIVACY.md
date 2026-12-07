@@ -43,4 +43,4 @@ Compound Leverage. Review each connector's own privacy terms before authorizing 
 
 ## Contact
 
-Questions about this policy: [partners@compoundleverage.com](mailto:partners@compoundleverage.com).
+Questions about this policy: [support@compoundleverage.com](mailto:support@compoundleverage.com).
