@@ -61,7 +61,7 @@ any actions the plugin takes through them on your behalf.
 
 ## Support and community
 
-Community support: [skool.com/thinkschool/about](https://www.skool.com/thinkschool/about).
+Community support: [skool.com/work-less-do-more-2569/about](https://www.skool.com/work-less-do-more-2569/about).
 Partnerships and institutional licensing:
 [compoundleverage.com/contact-sales](https://www.compoundleverage.com/contact-sales/)
 or [partners@compoundleverage.com](mailto:partners@compoundleverage.com).
