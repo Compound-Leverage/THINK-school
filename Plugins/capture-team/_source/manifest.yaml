@@ -17,7 +17,7 @@ claude:
   # unknown), so they are intentionally not rendered into the Claude manifest. The
   # canonical support/privacy/terms destinations live in the marketplace manifest
   # owner contact and the repository SUPPORT.md/PRIVACY.md/TERMS.md.
-  version: "1.2.2"
+  version: "1.2.3"
   display_name: "Managed Teams for Capture Work"
   keywords:
     - ai-team
@@ -29,7 +29,7 @@ claude:
     - intelligence-brief
 
 openai:
-  version: "1.2.2"
+  version: "1.2.3"
   display_name: "Managed Team for Capture Work"
   short_description: "Find, qualify & pursue"
   developer_name: Compound Leverage
