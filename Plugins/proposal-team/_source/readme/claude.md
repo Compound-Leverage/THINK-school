@@ -4,10 +4,6 @@
 
 Assess an opportunity, develop the response, and review the proposal through an autonomous or human-led workflow.
 
-## Installation
-
-Follow the [Claude Code marketplace instructions](../../../.claude-plugin/README.md). Confirm the plugin is available in your client before using it. A repository manifest alone does not confirm a successful installation.
-
 ## Configuration
 
 Identify the organization explicitly. Supply only authorized organization information and sources. Provide organization criteria and inputs through the supported plugin configuration and session context. Do not assume live CRM access, procurement data, or permission to contact third parties.
@@ -36,6 +32,6 @@ Choose autonomous internal execution or human-led stage gating. Authorized human
 
 ## Troubleshooting and privacy
 
-If a connector is missing, use supplied files or session context and report limitations. If a skill is unavailable, verify installation and reload the client. Keep confidential configuration in authorized private storage, not public repositories. Do not include credentials or unnecessary personal information.
+If a connector is missing, use supplied files or session context and report limitations. If a skill is unavailable, reload the client. Keep confidential organization details in authorized private storage, not public repositories. Do not include sensitive or unnecessary personal information.
 
 [Privacy policy](https://www.compoundleverage.com/privacy/) · [Terms](https://www.compoundleverage.com/terms/) · [Support](https://www.compoundleverage.com/contact/) · [Documentation](https://platform.compoundleverage.com/getting-started/plugin-quick-start/)
