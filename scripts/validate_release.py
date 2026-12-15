@@ -22,6 +22,7 @@ def require(condition, message):
 # "proposal-team" so install commands, docs, and paths are unaffected.
 PACKAGE_NAME_OVERRIDES = {
     "proposal-team": "compound-leverage-proposal-team",
+    "capture-team": "compound-leverage-capture-team",
 }
 
 for manifest, platform, metadata in [
