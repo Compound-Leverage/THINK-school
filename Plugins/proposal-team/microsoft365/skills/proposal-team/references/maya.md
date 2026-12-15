@@ -46,7 +46,7 @@ pursuit triggers Full.
 
 ## Setup required
 
-This orchestrator dispatches to the other skills in this plugin -- install the whole
+This orchestrator dispatches to the other skills in this plugin -- use the whole
 plugin, not just this one. All pricing, ROI, and company-specific content comes from
 `../../../assets/` (see `references/priya.md` for what to fill in).
 
