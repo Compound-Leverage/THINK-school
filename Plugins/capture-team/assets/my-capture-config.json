@@ -95,7 +95,7 @@
   "enrichment": {
     "_instructions": "Kipp's contact/company enrichment provider and key.",
     "provider": "[e.g. an email-finder or enrichment service, or whatever you use]",
-    "api_key_env_var": "[NAME OF YOUR ENV VAR -- never paste the key itself here]"
+    "api_key_reference": "[NAME OF THE STORED REFERENCE TO YOUR KEY -- never paste the key itself here]"
   },
 
   "delivery": {

@@ -24,10 +24,10 @@ The repository's Claude marketplace manifest uses [`.claude-plugin/marketplace.j
 
 ```text
 /plugin marketplace add Compound-Leverage/THINK-school
-/plugin install capture-team@think-school
+/plugin install compound-leverage-capture-team@think-school
 ```
 
-Or install `proposal-team@think-school`. See [Claude instructions](../.claude-plugin/README.md). These commands are for Claude Code, **not ordinary Claude chat**.
+Or install `compound-leverage-proposal-team@think-school`. See [Claude instructions](../.claude-plugin/README.md). These commands are for Claude Code, **not ordinary Claude chat**.
 
 ### OpenAI (Codex packages)
 

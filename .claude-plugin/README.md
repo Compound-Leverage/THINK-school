@@ -6,10 +6,10 @@ In Claude Code:
 
 ```text
 /plugin marketplace add Compound-Leverage/THINK-school
-/plugin install capture-team@think-school
+/plugin install compound-leverage-capture-team@think-school
 ```
 
-Alternatively, install `proposal-team@think-school`. Reload plugins or restart the session if your environment requires it.
+Alternatively, install `compound-leverage-proposal-team@think-school`. Reload plugins or restart the session if your environment requires it.
 
 **Claude Code plugins are not the same as ordinary Claude.ai chat attachments.** Configure your own organizational inputs; do not put private credentials into committed files. Store custom configuration outside replaceable plugin files where practical.
 
