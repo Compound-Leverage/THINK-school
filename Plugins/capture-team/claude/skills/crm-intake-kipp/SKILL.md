@@ -38,7 +38,7 @@ already access them in this session. Configure
 - `notion.*_db_id` -- your Contacts, Orgs, and Deals Pipeline database IDs
   (shown as Notion fields for illustration -- rename/restructure to match
   whatever CRM you actually use)
-- `enrichment.provider` and `enrichment.api_key_env_var` -- your enrichment tool
+- `enrichment.provider` and `enrichment.api_key_reference` -- your enrichment tool
 
 ## Process
 

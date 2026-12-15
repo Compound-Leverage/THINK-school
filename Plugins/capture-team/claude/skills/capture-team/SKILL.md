@@ -37,7 +37,7 @@ gate the user selected.
 
 ## Setup required
 
-This orchestrator dispatches to the other skills in this plugin — install the whole
+This orchestrator dispatches to the other skills in this plugin — use the whole
 plugin, not only this skill. Organization criteria and delivery preferences come from
 `../../assets/my-capture-config.json` or equivalent authorized session context.
 
