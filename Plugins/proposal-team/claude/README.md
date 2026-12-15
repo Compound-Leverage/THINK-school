@@ -4,10 +4,6 @@
 
 Assess an opportunity, develop the response, and review the proposal through an autonomous or human-led workflow.
 
-## Installation
-
-Follow the [Claude Code marketplace instructions](../../../.claude-plugin/README.md). Confirm the plugin is available in your client before using it. A repository manifest alone does not confirm a successful installation.
-
 ## Configuration
 
 Identify the organization explicitly. Supply only authorized organization information and sources. Provide organization criteria and inputs through the supported plugin configuration and session context. Do not assume live CRM access, procurement data, or permission to contact third parties.

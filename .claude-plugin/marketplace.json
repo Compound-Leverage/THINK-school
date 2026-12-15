@@ -5,17 +5,17 @@
     "email": "support@compoundleverage.com"
   },
   "metadata": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "description": "Compound Leverage Managed Teams deliver completed capture and proposal work through autonomous or human-led execution using your organizational data, resources, and tools."
   },
   "plugins": [
     {
-      "name": "capture-team",
+      "name": "compound-leverage-capture-team",
       "source": "./Plugins/capture-team/claude",
       "description": "Finds, qualifies, researches, and helps pursue opportunities, delivering completed capture work through autonomous or human-led execution."
     },
     {
-      "name": "proposal-team",
+      "name": "compound-leverage-proposal-team",
       "source": "./Plugins/proposal-team/claude",
       "description": "Assesses opportunities, responds to solicitations, and reviews proposals, delivering completed proposal work through autonomous or human-led execution."
     }

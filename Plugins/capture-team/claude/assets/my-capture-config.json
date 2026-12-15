@@ -52,7 +52,7 @@
 
   "scanning": {
     "_instructions": "Sources Chet scans for new signals, and the minimum group size to qualify as a cluster.",
-    "sources": ["[e.g. Grants.gov]", "[e.g. sector news]"],
+    "sources": ["[e.g. a federal grants portal]", "[e.g. sector news]"],
     "gap_volume_threshold": "[e.g. 3 -- minimum member count for a group to qualify]"
   },
 
@@ -94,7 +94,7 @@
 
   "enrichment": {
     "_instructions": "Kipp's contact/company enrichment provider and key.",
-    "provider": "[e.g. Hunter.io, Clearbit, Apollo, or whatever you use]",
+    "provider": "[e.g. an email-finder or enrichment service, or whatever you use]",
     "api_key_env_var": "[NAME OF YOUR ENV VAR -- never paste the key itself here]"
   },
 

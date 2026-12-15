@@ -11,7 +11,8 @@ shared_urls:
   terms_of_service: https://www.compoundleverage.com/terms/
 
 claude:
-  version: "1.4.0"
+  name: compound-leverage-capture-team
+  version: "1.4.1"
   display_name: "Managed Teams for Capture Work"
   support_url: https://www.compoundleverage.com/contact/
   documentation_url: https://platform.compoundleverage.com/getting-started/plugin-quick-start/
@@ -25,7 +26,7 @@ claude:
     - intelligence-brief
 
 openai:
-  version: "1.4.0"
+  version: "1.4.1"
   display_name: "Managed Team for Capture Work"
   short_description: "Find, qualify & pursue"
   developer_name: Compound Leverage
@@ -53,7 +54,7 @@ openai:
     - grant-seeking
 
 microsoft365:
-  version: "1.4.0"
+  version: "1.4.1"
   app_id: "9b02e575-2775-4ef4-a5a1-b1d5ee247041"
   agent_id: "captureTeam"
   display_name: "Capture Team"

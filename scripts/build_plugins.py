@@ -58,7 +58,7 @@ def load_yaml(path):
 def render_claude_plugin_json(manifest, descriptions):
     c = manifest["claude"]
     data = {
-        "name": manifest["name"],
+        "name": c.get("name", manifest["name"]),
         "displayName": c["display_name"],
         "version": c["version"],
         # Directory-only metadata: Claude Code currently warns that it ignores this

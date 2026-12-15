@@ -11,7 +11,8 @@ shared_urls:
   terms_of_service: https://www.compoundleverage.com/terms/
 
 claude:
-  version: "1.4.0"
+  name: compound-leverage-proposal-team
+  version: "1.4.1"
   display_name: "Managed Teams for Proposal Work"
   support_url: https://www.compoundleverage.com/contact/
   documentation_url: https://platform.compoundleverage.com/getting-started/plugin-quick-start/
@@ -29,7 +30,7 @@ claude:
     - grant-writing
 
 openai:
-  version: "1.4.0"
+  version: "1.4.1"
   display_name: "Managed Team for Proposal Work"
   short_description: "Assess, respond & review"
   developer_name: Compound Leverage
@@ -60,7 +61,7 @@ openai:
     - small-business
 
 microsoft365:
-  version: "1.4.0"
+  version: "1.4.1"
   app_id: "5d6a3f5c-b550-4396-84a9-6370188c2079"
   agent_id: "proposalTeam"
   display_name: "Proposal Team"

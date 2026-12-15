@@ -27,9 +27,12 @@ for manifest, platform, metadata in [
         errors.append(f"{manifest}: cannot read marketplace: {exc}")
         continue
     names = [p.get("name") for p in plugins]
-    require(sorted(names) == ["capture-team", "proposal-team"], f"{manifest}: expected Capture and Proposal only")
+    prefix = "compound-leverage-" if platform == "claude" else ""
+    require(sorted(names) == [prefix + "capture-team", prefix + "proposal-team"],
+            f"{manifest}: expected Capture and Proposal only")
     for plugin in plugins:
-        name = plugin.get("name", "")
+        listed_name = plugin.get("name", "")
+        name = listed_name[len(prefix):] if prefix and listed_name.startswith(prefix) else listed_name
         source = plugin.get("source", "")
         if isinstance(source, dict):
             source = source.get("path", "")
@@ -43,7 +46,7 @@ for manifest, platform, metadata in [
         meta = package / metadata
         try:
             details = json.loads(meta.read_text(encoding="utf-8"))
-            require(details.get("name") == name, f"{meta}: name mismatch")
+            require(details.get("name") == listed_name, f"{meta}: name mismatch")
             version = details.get("version")
             require(isinstance(version, str) and bool(version), f"{meta}: missing version")
             package_versions[(name, platform)] = version

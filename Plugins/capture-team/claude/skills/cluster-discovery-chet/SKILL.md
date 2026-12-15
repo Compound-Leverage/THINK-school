@@ -110,7 +110,7 @@ entities, buyer identity, budget confirmation, gap volume, deadline/window, stat
 - Mine per qualifying group, not per individual event (Market/Cluster Discovery)
 - Chet works from your configured scanning sources and whatever tools you've connected in
   this session — he doesn't claim access to any specific procurement or grant database
-  (SAM.gov, Grants.gov, GovWin, Foundation Directory, or similar) unless you've connected it
+  (a federal contracting portal, a federal grants portal, a bid-intelligence service, a foundation directory, or similar) unless you've connected it
 - No em dashes in any output
 
 ## Directory-Safe Runtime Behavior
