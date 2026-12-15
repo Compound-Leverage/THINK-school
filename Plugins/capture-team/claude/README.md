@@ -6,7 +6,7 @@ Find, qualify, research, and help pursue opportunities through an autonomous or 
 
 ## Configuration
 
-Identify the organization explicitly. Supply only authorized organization information and sources. Provide organization criteria and inputs through the supported plugin configuration and session context. Do not assume live CRM access, procurement data, or permission to contact third parties.
+Say **“Set up my Managed Team for Capture Work”** and name the organization. Start with a simple capture profile or use an existing Company Brain you authorize. Confirm the proposed criteria, then choose a small first assignment. Nothing needs to be saved or connected to run from approved session materials.
 
 ## First assignment
 

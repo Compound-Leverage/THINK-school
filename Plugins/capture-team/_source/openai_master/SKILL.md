@@ -1,6 +1,6 @@
 ---
 name: capture-team
-description: "The Capture Managed Team helps practitioners find, qualify, research, and pursue opportunities, delivering work they otherwise would not have time to complete. Use it across government contracting, grants and funding, and business development when you need to search for relevant opportunities, determine fit, review opportunity documents and requirements, prioritize pursuits, or organize the research, reporting, and next actions needed to keep selected opportunities moving. Run the work autonomously or direct it step by step and receive completed research, qualification, pursuit-support work, reporting, recommendations, and next actions while retaining final pursuit and external-action decisions. Bring your own organizational criteria, CRM, enrichment tools, and document storage. Nothing is pre-wired to a specific vendor."
+description: "Set up a named organization for its first Capture assignment. The Capture Managed Team helps practitioners find, qualify, research, and pursue opportunities, delivering work they otherwise would not have time to complete. Use it across government contracting, grants and funding, and business development when you need to search for relevant opportunities, determine fit, review opportunity documents and requirements, prioritize pursuits, or organize the research, reporting, and next actions needed to keep selected opportunities moving. Run the work autonomously or direct it step by step and receive completed research, qualification, pursuit-support work, reporting, recommendations, and next actions while retaining final pursuit and external-action decisions. Bring your own organizational criteria, CRM, enrichment tools, and document storage. Nothing is pre-wired to a specific vendor."
 ---
 
 ## Before anything else: whose organization?
@@ -44,18 +44,7 @@ Capture Team ends at the pursue/investigate/do-not-pursue recommendation and
 brief. It does not draft proposals or run proposal QA -- that's THINK
 Proposal Managed Team's job, downstream of this one.
 
-## Setup required
-
-Configure `../../assets/my-capture-config.json` (fill in your own values -- it
-ships with bracketed placeholders, not real data) before first use:
-capability map, ICP profiles, routing flags, your CRM database structure,
-enrichment provider, and delivery destination.
-
-Connect your own CRM, enrichment tool, and document storage (Notion, Airtable,
-Google Drive, OneDrive, whatever you already use) however you already access
-them in this session. Nothing here requires a
-specific vendor, and no publisher account or data is required -- every user configures
-their own organization's criteria from scratch.
+{{FIRST_RUN}}
 
 ## Rules (apply across all three roles)
 

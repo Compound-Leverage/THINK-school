@@ -12,7 +12,7 @@ request, and don't force one opportunity into the other pattern's shape.
 
 ## Setup required
 
-Configure `../../assets/my-capture-config.json` before first use:
+Use a confirmed capture profile from this session, or load it from an authorized configuration based on `../../assets/my-capture-config.json`:
 - `capability_map` — your placement-capable capabilities, each with signal keywords and any
   groups already known to carry that gap
 - `scanning.sources` — the funding/mandate/sector sources you scan for new signals
@@ -40,7 +40,7 @@ default:
 - Something else — ask them to describe it
 
 Once you know whose organization, get their criteria one of three ways, in this order:
-1. Already stored in `my-capture-config.json` — use it as configured
+1. Already confirmed in this session or stored in an authorized configuration — use it as configured
 2. Not stored, but they have a website — offer to read it and draft a starting
    `capability_map` and `qualification_profiles` entry from it (services offered, sectors
    served, geography, any visible certifications). Always show the draft back for
@@ -49,9 +49,9 @@ Once you know whose organization, get their criteria one of three ways, in this 
    qualification decisions depend on
 3. No website, or it doesn't say enough — ask the user to type the criteria directly
 
-Either way, once the criteria are confirmed, ask whether to save them into
-`my-capture-config.json` for future searches, or use them for this search only and
-discard afterward. Don't write to the config file without that confirmation.
+Once criteria and sources are confirmed, run a requested search in session without an
+extra prompt about saving. Save only with explicit permission for an approved
+destination, never to the shipped template.
 
 ## Opportunity Discovery (default — individual opportunities)
 
@@ -64,8 +64,9 @@ our capabilities" — one opportunity, one candidate, no bounded-group logic.
    announcements — that match
 2. For each match, capture: opportunity name, organization/funder/agency, description,
    deadline (if available), funding/contract amount (if available), and source link
-3. Hand each opportunity to Kipp as its own candidate record — no bounded-group or
-   minimum-member-count logic applies in this mode
+3. For Find-only work, return the sourced results and stop. If qualification was
+   requested, hand each opportunity to Kipp as its own candidate record. No
+   bounded-group or minimum-member-count logic applies in this mode.
 
 ## Market/Cluster Discovery (named, bounded groups sharing a capacity gap)
 
