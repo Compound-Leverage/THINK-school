@@ -25,6 +25,10 @@ PACKAGE_NAME_OVERRIDES = {
     "capture-team": "compound-leverage-capture-team",
 }
 
+# The Claude directory refuses a changed plugin name, so capture-team keeps its originally
+# submitted identity on Claude only.
+CLAUDE_IDENTITY_OVERRIDES = {"capture-team": "capture-team"}
+
 for manifest, platform, metadata in [
     (".claude-plugin/marketplace.json", "claude", ".claude-plugin/plugin.json"),
     (".agents/plugins/marketplace.json", "openai", ".codex-plugin/plugin.json"),
@@ -59,6 +63,8 @@ for manifest, platform, metadata in [
         try:
             details = json.loads(meta.read_text(encoding="utf-8"))
             expected_identity = PACKAGE_NAME_OVERRIDES.get(name, name)
+            if platform == "claude" and name in CLAUDE_IDENTITY_OVERRIDES:
+                expected_identity = CLAUDE_IDENTITY_OVERRIDES[name]
             require(details.get("name") == expected_identity, f"{meta}: name mismatch")
             if platform == "openai":
                 require(listed == details.get("name"), f"{manifest}: listing name {listed} != package identity {details.get('name')}")

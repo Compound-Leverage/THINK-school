@@ -67,7 +67,7 @@ def render_claude_plugin_json(manifest, descriptions):
     # interface URLs. shared_urls/support_url remain in _source because the OpenAI
     # render (render_openai_plugin_json) still consumes them.
     data = {
-        "name": manifest["name"],
+        "name": c.get("name", manifest["name"]),
         "displayName": c["display_name"],
         "version": c["version"],
         "description": descriptions["long_description"],
