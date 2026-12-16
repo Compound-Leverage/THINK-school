@@ -10,7 +10,7 @@
   },
   "plugins": [
     {
-      "name": "proposal-team",
+      "name": "compound-leverage-proposal-team",
       "source": {
         "source": "local",
         "path": "./Plugins/proposal-team/openai"
@@ -26,7 +26,7 @@
       }
     },
     {
-      "name": "capture-team",
+      "name": "compound-leverage-capture-team",
       "source": {
         "source": "local",
         "path": "./Plugins/capture-team/openai"

@@ -28,3 +28,10 @@ capabilities:
     openai:
       path: skills/capture-team/SKILL.md
       marker: "makes the final pursuit call"
+  - id: first-capture-assignment
+    claude:
+      path: skills/capture-team/SKILL.md
+      marker: "## Set up your first Capture assignment"
+    openai:
+      path: skills/capture-team/SKILL.md
+      marker: "## Set up your first Capture assignment"

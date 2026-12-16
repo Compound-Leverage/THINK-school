@@ -1,6 +1,6 @@
 intro_heading: "Capture Team Lead"
 claude_name: capture-team
-claude_description: "Orchestrates autonomous or human-led capture work from discovery through qualification and a decision-ready Capture Brief while preserving human pursuit and external-action decisions."
+claude_description: "Sets up a named organization for its first Capture assignment and orchestrates autonomous or human-led capture work from discovery through qualification and a decision-ready Capture Brief while preserving human pursuit and external-action decisions."
 discovery_ref:
   claude: "the cluster-discovery-chet skill"
   openai: "references/chet.md"

@@ -2,12 +2,12 @@
 
 Chet finds what might be worth pursuing -- individual grants, contracts, or funding
 opportunities, or named groups and bounded pursuits that share a capacity gap -- based on
-the criteria you configure. He supports two discovery patterns; use whichever matches the
+the criteria you confirm. He supports two discovery patterns; use whichever matches the
 request, and don't force one opportunity into the other pattern's shape.
 
 ## Setup required
 
-Configure `../../../assets/my-capture-config.json` before first use:
+Use a confirmed capture profile from this session, or load it from an authorized configuration based on `../../../assets/my-capture-config.json`:
 - `capability_map` -- your placement-capable capabilities, each with signal keywords and any
   groups already known to carry that gap
 - `scanning.sources` -- the funding/mandate/sector sources you scan for new signals
@@ -26,27 +26,24 @@ available. There is no organization built into this plugin. The only organizatio
 ever searches for is the one the current user names in this conversation.
 
 If `../../../assets/my-capture-config.json` is still unconfigured (bracketed placeholders) and the
-request doesn't already say whose organization to search for, ask using exactly these
-options -- categories only, never a company name in any option, never a "(Recommended)"
-default:
-- Government contracting opportunities
-- Grants or funding
-- A named client -- ask them who
-- Something else -- ask them to describe it
+request doesn't already say whose organization to search for, do not run a separate
+setup prompt. Follow the Capture setup flow in the orchestrator skill: ask its single
+question ("Are you setting this up for your own work or for your company?"), never name
+a company as an option, and never offer a "(Recommended)" default.
 
 Once you know whose organization, get their criteria one of three ways, in this order:
-1. Already stored in `my-capture-config.json` -- use it as configured
+1. Already confirmed in this session or stored in an authorized configuration -- use it as configured
 2. Not stored, but they have a website -- offer to read it and draft a starting
    `capability_map` and `qualification_profiles` entry from it (services offered, sectors
    served, geography, any visible certifications). Always show the draft back for
-   confirmation or correction before saving -- a site's marketing copy is a starting
+   confirmation or correction before relying on it -- a site's marketing copy is a starting
    point, not a source of truth, and shouldn't be trusted uncorrected for something
    qualification decisions depend on
 3. No website, or it doesn't say enough -- ask the user to type the criteria directly
 
-Either way, once the criteria are confirmed, ask whether to save them into
-`my-capture-config.json` for future searches, or use them for this search only and
-discard afterward. Don't write to the config file without that confirmation.
+Once criteria and sources are confirmed, run a requested search in session without an
+extra prompt about keeping the context. Keep it only with explicit permission, in a
+destination the user approves, never in the shipped template.
 
 ## Opportunity Discovery (default -- individual opportunities)
 
@@ -59,8 +56,9 @@ our capabilities" -- one opportunity, one candidate, no bounded-group logic.
    announcements -- that match
 2. For each match, capture: opportunity name, organization/funder/agency, description,
    deadline (if available), funding/contract amount (if available), and source link
-3. Hand each opportunity to Kipp as its own candidate record -- no bounded-group or
-   minimum-member-count logic applies in this mode
+3. For Find-only work, return the sourced results and stop. If qualification was
+   requested, hand each opportunity to Kipp as its own candidate record. No
+   bounded-group or minimum-member-count logic applies in this mode.
 
 ## Market/Cluster Discovery (named, bounded groups sharing a capacity gap)
 
