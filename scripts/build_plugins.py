@@ -198,6 +198,9 @@ def render_team(team):
     shared_claude = shared_runtime_guidance()
     shared_openai = shared_claude.replace("—", "--")
 
+    first_run_path = src / "first-run.md"
+    first_run = read_text(first_run_path).rstrip() if first_run_path.is_file() else ""
+
     out = {}
 
     # plugin.json
@@ -227,7 +230,7 @@ def render_team(team):
 
     # openai master SKILL.md (verbatim) + hoisted cross-platform runtime guidance
     master = read_text(src / "openai_master" / "SKILL.md").rstrip("\n") + "\n\n" + shared_openai
-    out[f"openai/skills/{team}/SKILL.md"] = master.encode("utf-8")
+    out[f"openai/skills/{team}/SKILL.md"] = master.replace("{{FIRST_RUN}}", first_run).encode("utf-8")
 
     # per-role skill content: unified (one body.md -> both shapes) or legacy
     # (separate claude.md/openai.md, copied out verbatim) -- see module docstring.
@@ -239,7 +242,7 @@ def render_team(team):
         role_dir = src / "skills" / key
         body_path = role_dir / "body.md"
         if body_path.exists():
-            body = read_text(body_path)
+            body = read_text(body_path).replace("{{FIRST_RUN}}", first_run)
             meta = load_yaml(role_dir / "meta.yaml")
             if "claude" in platforms:
                 rendered = render_unified_claude_skill(body, meta).rstrip("\n") + "\n\n" + shared_claude

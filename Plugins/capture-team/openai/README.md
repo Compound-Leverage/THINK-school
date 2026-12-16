@@ -10,7 +10,7 @@ Follow the [Codex marketplace instructions](../../../.agents/README.md). Confirm
 
 ## Configuration
 
-Identify the organization explicitly. Supply only authorized organization information and sources. Complete the placeholders in `./assets/my-capture-config.json`. Do not assume live CRM access, procurement data, or permission to contact third parties.
+Say **“Set up my Managed Team for Capture Work”** and name the organization. Choose My Work Brain (your role and priorities) or My Company Brain (organization capabilities and pursuit criteria), start light, or reuse an existing Company Brain you authorize. Confirm the proposed criteria, then choose a small first assignment. Nothing needs to be kept or connected to run from approved session materials.
 
 ## First assignment
 

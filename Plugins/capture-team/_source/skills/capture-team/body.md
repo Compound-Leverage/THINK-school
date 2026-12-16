@@ -28,11 +28,7 @@ from files, user-provided context, or credible public sources; state the limitat
 the final report. In human-led mode, report after each requested stage and wait at the
 gate the user selected.
 
-## Setup required
-
-This orchestrator dispatches to the other skills in this plugin — use the whole
-plugin, not only this skill. Organization criteria and delivery preferences come from
-`{{ASSETS}}/my-capture-config.json` or equivalent authorized session context.
+{{FIRST_RUN}}
 
 ## Rules
 
