@@ -36,10 +36,15 @@ for manifest, platform, metadata in [
     except (OSError, ValueError, KeyError) as exc:
         errors.append(f"{manifest}: cannot read marketplace: {exc}")
         continue
+    # The Claude listing keeps the short folder names; the OpenAI/Codex listing must use the
+    # package identity from plugin.json or a clean Codex install cannot resolve the package.
+    FOLDER_OF = {v: k for k, v in PACKAGE_NAME_OVERRIDES.items()}
+    expected_names = sorted(PACKAGE_NAME_OVERRIDES.values() if platform == "openai" else PACKAGE_NAME_OVERRIDES.keys())
     names = [p.get("name") for p in plugins]
-    require(sorted(names) == ["capture-team", "proposal-team"], f"{manifest}: expected Capture and Proposal only")
+    require(sorted(names) == expected_names, f"{manifest}: expected Capture and Proposal only, listed as {expected_names}")
     for plugin in plugins:
-        name = plugin.get("name", "")
+        listed = plugin.get("name", "")
+        name = FOLDER_OF.get(listed, listed) if platform == "openai" else listed
         source = plugin.get("source", "")
         if isinstance(source, dict):
             source = source.get("path", "")
@@ -55,6 +60,8 @@ for manifest, platform, metadata in [
             details = json.loads(meta.read_text(encoding="utf-8"))
             expected_identity = PACKAGE_NAME_OVERRIDES.get(name, name)
             require(details.get("name") == expected_identity, f"{meta}: name mismatch")
+            if platform == "openai":
+                require(listed == details.get("name"), f"{manifest}: listing name {listed} != package identity {details.get('name')}")
             version = details.get("version")
             require(isinstance(version, str) and bool(version), f"{meta}: missing version")
             package_versions[(name, platform)] = version

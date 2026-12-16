@@ -6,7 +6,7 @@ Find, qualify, research, and help pursue opportunities through an autonomous or 
 
 ## Configuration
 
-Say **“Set up my Managed Team for Capture Work”** and name the organization. Start with a simple capture profile or use an existing Company Brain you authorize. Confirm the proposed criteria, then choose a small first assignment. Nothing needs to be saved or connected to run from approved session materials.
+Say **“Set up my Managed Team for Capture Work”** and name the organization. Choose My Work Brain (your role and priorities) or My Company Brain (organization capabilities and pursuit criteria), start light, or reuse an existing Company Brain you authorize. Confirm the proposed criteria, then choose a small first assignment. Nothing needs to be kept or connected to run from approved session materials.
 
 ## First assignment
 
