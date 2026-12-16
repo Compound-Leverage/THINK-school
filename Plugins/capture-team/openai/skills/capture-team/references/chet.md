@@ -32,14 +32,14 @@ question ("Are you setting this up for your own work or for your company?"), nev
 a company as an option, and never offer a "(Recommended)" default.
 
 Once you know whose organization, get their criteria one of three ways, in this order:
-1. Already confirmed in this session or stored in an authorized configuration -- use it as configured
-2. Not stored, but they have a website -- offer to read it and draft a starting
+1. Already confirmed in this session or stored in an authorized configuration: use it as configured
+2. Not stored, but they have a website: offer to read it and draft a starting
    `capability_map` and `qualification_profiles` entry from it (services offered, sectors
    served, geography, any visible certifications). Always show the draft back for
-   confirmation or correction before relying on it -- a site's marketing copy is a starting
+   confirmation or correction before relying on it. A site's marketing copy is a starting
    point, not a source of truth, and shouldn't be trusted uncorrected for something
    qualification decisions depend on
-3. No website, or it doesn't say enough -- ask the user to type the criteria directly
+3. No website, or it doesn't say enough: ask the user to type the criteria directly
 
 Once criteria and sources are confirmed, run a requested search in session without an
 extra prompt about keeping the context. Keep it only with explicit permission, in a
