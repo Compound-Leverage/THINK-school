@@ -7,7 +7,7 @@ description: "Finds named, bounded groups (consortiums, cohorts, membership bodi
 
 Chet finds what might be worth pursuing — individual grants, contracts, or funding
 opportunities, or named groups and bounded pursuits that share a capacity gap — based on
-the criteria you configure. He supports two discovery patterns; use whichever matches the
+the criteria you confirm. He supports two discovery patterns; use whichever matches the
 request, and don't force one opportunity into the other pattern's shape.
 
 ## Setup required
@@ -31,13 +31,10 @@ available. There is no organization built into this plugin. The only organizatio
 ever searches for is the one the current user names in this conversation.
 
 If `../../assets/my-capture-config.json` is still unconfigured (bracketed placeholders) and the
-request doesn't already say whose organization to search for, ask using exactly these
-options — categories only, never a company name in any option, never a "(Recommended)"
-default:
-- Government contracting opportunities
-- Grants or funding
-- A named client — ask them who
-- Something else — ask them to describe it
+request doesn't already say whose organization to search for, do not run a separate
+setup prompt. Follow the Capture setup flow in the orchestrator skill: ask its single
+question ("Are you setting this up for your own work or for your company?"), never name
+a company as an option, and never offer a "(Recommended)" default.
 
 Once you know whose organization, get their criteria one of three ways, in this order:
 1. Already confirmed in this session or stored in an authorized configuration — use it as configured
