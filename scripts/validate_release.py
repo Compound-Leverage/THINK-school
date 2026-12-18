@@ -22,11 +22,11 @@ def require(condition, message):
 # "proposal-team" so install commands, docs, and paths are unaffected.
 PACKAGE_NAME_OVERRIDES = {
     "proposal-team": "compound-leverage-proposal-team",
-    "capture-team": "compound-leverage-capture-team",
+    "capture-team": "capture-team",
 }
 
-# The Claude directory refuses a changed plugin name, so capture-team keeps its originally
-# submitted identity on Claude only.
+# Capture keeps its originally submitted name (capture-team) on both platforms;
+# only proposal-team differs (name collision).
 CLAUDE_IDENTITY_OVERRIDES = {}
 
 for manifest, platform, metadata in [
