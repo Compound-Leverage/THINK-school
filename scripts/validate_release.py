@@ -25,9 +25,9 @@ PACKAGE_NAME_OVERRIDES = {
     "capture-team": "capture-team",
 }
 
-# Capture: OpenAI keeps its existing listing name (capture-team); the fresh Claude
-# submission uses compound-leverage-capture-team.
-CLAUDE_IDENTITY_OVERRIDES = {"capture-team": "compound-leverage-capture-team"}
+# Capture keeps its originally submitted name (capture-team) on both platforms;
+# only proposal-team differs (name collision).
+CLAUDE_IDENTITY_OVERRIDES = {}
 
 for manifest, platform, metadata in [
     (".claude-plugin/marketplace.json", "claude", ".claude-plugin/plugin.json"),
