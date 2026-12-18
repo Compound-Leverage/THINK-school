@@ -32,6 +32,6 @@ Run internal discovery, qualification, research, and reporting autonomously or d
 
 ## Troubleshooting and privacy
 
-If a connector is missing, use supplied files or session context and report limitations. If a skill is unavailable, reload the client. Keep confidential organization details in authorized private storage, not public repositories. Do not include sensitive or unnecessary personal information.
+If a connector is missing, use supplied files or session context and report limitations. If a skill is unavailable, check that the plugin is enabled. Keep confidential organization details in authorized private storage, not public repositories. Do not include sensitive or unnecessary personal information.
 
 [Privacy policy](https://www.compoundleverage.com/privacy/) · [Terms](https://www.compoundleverage.com/terms/) · [Support](https://www.compoundleverage.com/contact/) · [Documentation](https://platform.compoundleverage.com/getting-started/plugin-quick-start/)
