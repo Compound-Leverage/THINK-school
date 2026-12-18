@@ -10,7 +10,7 @@
   },
   "plugins": [
     {
-      "name": "compound-leverage-proposal-team",
+      "name": "proposal-team",
       "source": {
         "source": "local",
         "path": "./Plugins/proposal-team/openai"
