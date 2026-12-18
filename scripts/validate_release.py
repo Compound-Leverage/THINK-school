@@ -21,13 +21,13 @@ def require(condition, message):
 # connector/publisher); the marketplace listing name and Plugins/ folder stay
 # "proposal-team" so install commands, docs, and paths are unaffected.
 PACKAGE_NAME_OVERRIDES = {
-    "proposal-team": "compound-leverage-proposal-team",
+    "proposal-team": "proposal-team",
     "capture-team": "capture-team",
 }
 
 # Capture keeps its originally submitted name (capture-team) on both platforms;
-# only proposal-team differs (name collision).
-CLAUDE_IDENTITY_OVERRIDES = {}
+# only proposal-team differs, on Claude only (name collision); OpenAI keeps proposal-team.
+CLAUDE_IDENTITY_OVERRIDES = {"proposal-team": "compound-leverage-proposal-team"}
 
 for manifest, platform, metadata in [
     (".claude-plugin/marketplace.json", "claude", ".claude-plugin/plugin.json"),
