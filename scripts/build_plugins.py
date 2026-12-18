@@ -83,7 +83,7 @@ def render_claude_plugin_json(manifest, descriptions):
 def render_openai_plugin_json(manifest, descriptions):
     o = manifest["openai"]
     data = {
-        "name": manifest["name"],
+        "name": o.get("name", manifest["name"]),
         "version": o["version"],
         "description": descriptions["openai_top_level_description"],
         "author": {"name": manifest["author"]["name"], "url": manifest["author"]["url"]},
