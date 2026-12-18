@@ -22,12 +22,12 @@ def require(condition, message):
 # "proposal-team" so install commands, docs, and paths are unaffected.
 PACKAGE_NAME_OVERRIDES = {
     "proposal-team": "compound-leverage-proposal-team",
-    "capture-team": "compound-leverage-capture-team",
+    "capture-team": "capture-team",
 }
 
-# The Claude directory refuses a changed plugin name, so capture-team keeps its originally
-# submitted identity on Claude only.
-CLAUDE_IDENTITY_OVERRIDES = {}
+# Capture: OpenAI keeps its existing listing name (capture-team); the fresh Claude
+# submission uses compound-leverage-capture-team.
+CLAUDE_IDENTITY_OVERRIDES = {"capture-team": "compound-leverage-capture-team"}
 
 for manifest, platform, metadata in [
     (".claude-plugin/marketplace.json", "claude", ".claude-plugin/plugin.json"),

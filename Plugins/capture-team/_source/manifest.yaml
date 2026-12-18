@@ -32,6 +32,8 @@ claude:
     - intelligence-brief
 
 openai:
+  # Existing OpenAI listing is named capture-team; the directory requires the name to match.
+  name: capture-team
   version: "1.3.2"
   display_name: "Managed Team for Capture Work"
   short_description: "Find, qualify & pursue"
