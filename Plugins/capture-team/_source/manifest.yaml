@@ -11,9 +11,9 @@ shared_urls:
   terms_of_service: https://www.compoundleverage.com/terms/
 
 claude:
-  # Claude directory identity must stay the name originally submitted (capture-team);
-  # the directory refuses a changed name. OpenAI uses the top-level name.
-  name: capture-team
+  # Fresh directory submission (2026-12-18): Claude identity matches the OpenAI name.
+  # Marketplace listing name and install command stay capture-team.
+  name: compound-leverage-capture-team
   # Claude Code's plugin.json recognizes only name/displayName/version/description/
   # author/homepage/repository/license/keywords. support/privacy/terms/documentation
   # URLs are unsupported directory-only fields (the native validator flags them as

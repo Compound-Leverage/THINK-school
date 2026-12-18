@@ -27,7 +27,7 @@ PACKAGE_NAME_OVERRIDES = {
 
 # The Claude directory refuses a changed plugin name, so capture-team keeps its originally
 # submitted identity on Claude only.
-CLAUDE_IDENTITY_OVERRIDES = {"capture-team": "capture-team"}
+CLAUDE_IDENTITY_OVERRIDES = {}
 
 for manifest, platform, metadata in [
     (".claude-plugin/marketplace.json", "claude", ".claude-plugin/plugin.json"),
