@@ -33,6 +33,8 @@ claude:
     - grant-writing
 
 openai:
+  # Existing OpenAI listing (1.1.20) is named proposal-team; the directory requires the name to match.
+  name: proposal-team
   version: "1.3.2"
   display_name: "Managed Team for Proposal Work"
   short_description: "Assess, respond & review"
